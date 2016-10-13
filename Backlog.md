@@ -1,5 +1,7 @@
-### For use case: 
-### View stock and social media information for a specified company
+#### For use case: 
+### View stock and social media information for a specified company.
+***
+
 
 **Frontend Team:**
 * Input company name/symbol with autocomplete to search for/find a company
