@@ -1,2 +1,2 @@
 ## How to install MongoDB on Ubuntu (Digital Ocean)
-https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-16-04
+https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-14-04
