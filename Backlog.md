@@ -14,11 +14,11 @@
 * Be able to save an image of a chart
 
 **Backend Team**
-* Setup Twitter API
+* Setup Twitter API (Complete)
 * Setup Google Trends API
 * Setup Yahoo Finance API -- Historical Data through Quandl
-* Setup MongoDB to store Twitter, Google Trends, and Yahoo Finance data
-* Setup Flask for internal REST API
+* Setup MongoDB to store Twitter, Google Trends, and Yahoo Finance data (Complete)
+* Setup Flask for internal REST API (Complete)
 
 **Data Engineering Team**
 * Start collecting data for the backend team to store
