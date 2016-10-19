@@ -13,3 +13,5 @@ Team Members:
   Isadora Latorre,
   Matt O'Hagan,
   Kevin Sanders
+
+Current Weekly Meetings: Tuesdays, 6:30PM
