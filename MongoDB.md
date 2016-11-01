@@ -5,3 +5,17 @@ https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubunt
 ## Log into server:
 ssh demo@107.170.60.133
 (Ask Josh for PW)
+
+
+MongoDB quick tutorial:
+
+to get stats on mongoDB do db.stats()
+to get list of commands do db.help()
+
+Definitions to know from relational to mongoDB
+Database -> Database
+Table -> Collection
+Tuple/row -> Document
+column -> Field
+Table join -> embedded documents
+primary key -> Primary key(this is a default key: key_id)
