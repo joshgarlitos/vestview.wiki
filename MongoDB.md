@@ -27,3 +27,6 @@ To check current database you’re in
 db   
 Check databases list  
 show dbs    
+
+**Sharding(might be useful for large amounts of data):  
+Storing data records across multiple machines, and it is able to meet the demands of data growth.  
