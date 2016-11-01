@@ -18,4 +18,12 @@ Table -> Collection
 Tuple/row -> Document  
 column -> Field  
 Table join -> embedded documents  
-primary key -> Primary key(this is a default key: key_id)  
+primary key -> Primary key(this is a default key: key_id) 
+
+To create/return to existing database:  
+use DATABASE_NAME  
+i.e: use twitter  
+To check current database you’re in  
+db   
+Check databases list  
+show dbs    
