@@ -3,22 +3,23 @@
 ***
 
 **Frontend Team:**
-* Input company name/symbol with autocomplete to search for/find a company
-* Upon picking a company from search, pull up basic stock data view (30 Days, 1 Day, or something along those lines) (Complete)
-* Chart of number of tweets per day -- rate of change, total number of tweets per day
-* Chart of number of followers per day -- rate of change, total number
-* Chart Google Trends data (search per day on Google for a company)
-* Chart Twitter sentiment -- positive vs negative
-* Be able to click into various charts to zoom in/focus on them
-* Be able to save an image of a chart
+* Complete: Input company name/symbol with autocomplete to search for/find a company
+* Complete: Picking a company from search, pull up basic stock data view (30 Days, 1 Day, or something along those lines)
+* Complete: Be able to play a history of stock prices for companies
+* Waiting on Data Eng: Chart of number of tweets per day -- rate of change, total number of tweets per day
+* Waiting on Data Eng: Chart of number of followers per day -- rate of change, total number
+* Dependent on Google Trend API Limits: Chart Google Trends data (search per day on Google for a company)
+* Waiting on Data Eng: Chart Twitter sentiment -- positive vs negative
 
 **Backend Team**
-* Setup Twitter API (Complete)
+* Complete: Setup Twitter API
 * Setup Google Trends API
-* Setup Yahoo Finance API (Complete)
-* Setup MongoDB to store Twitter, Google Trends, and Yahoo Finance data (Complete)
-* Setup Flask for internal REST API (Complete)
+* Complete: Setup Yahoo Finance API
+* Complete: Setup MongoDB to store Twitter, Google Trends, and Yahoo Finance data
+* Complete: Setup Flask for internal REST API
+* Complete: Enable MongoDB Compass GUI
 
 **Data Engineering Team**
-* Start collecting data for the backend team to store
-* Start sifting through data and cleaning for use
+* Analyze Tweet stats per company
+* Analyze Tweet sentiments per company
+* Analyze Tweet keywords per company
