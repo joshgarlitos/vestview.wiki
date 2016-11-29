@@ -13,7 +13,9 @@
 
 **Backend Team**
 * Complete: Setup Twitter API
-* Setup Google Trends API
+* Complete: Scrap Twitter Tap and make customer Twitter API to replace it
+* Complete: Create capped collections that automatically empty tweets when collection is too full
+* Complete: Setup Google Trends API
 * Complete: Setup Yahoo Finance API
 * Complete: Setup MongoDB to store Twitter, Google Trends, and Yahoo Finance data
 * Complete: Setup Flask for internal REST API
